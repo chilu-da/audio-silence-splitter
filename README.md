@@ -12,6 +12,4 @@ python -m venv .venv
 .venv/bin/python main.py
 ```
 
-Windowsでは `.venv/bin/python` の代わりに `.venv\Scripts\python.exe` を使います。
-
 音声を開いたら、録音に合わせて無音のしきい値を調整してください。

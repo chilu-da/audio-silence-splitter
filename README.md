@@ -14,4 +14,4 @@ python -m venv .venv
 
 Windowsでは `.venv/bin/python` の代わりに `.venv\Scripts\python.exe` を使います。
 
-音声を開いたら、録音に合わせて無音のしきい値を調整してください。FFmpegを使う変換や、環境ごとの再生は未検証です。
+音声を開いたら、録音に合わせて無音のしきい値を調整してください。
